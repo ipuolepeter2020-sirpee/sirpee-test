@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DJ Sir Pee Entertainment — professional DJ services for weddings, burials, birthdays and other events in Ogoja and beyond.">
+  <title>DJ Sir Pee Entertainment | Professional DJ Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="DJ Sir Pee Entertainment home">
+      <span class="brand-icon">♫</span><span>DJ SIR PEE <strong>ENTERTAINMENT</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#prices">Price List</a><a href="#register">Register</a><a href="#feedback">Feedback</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="button button-small" href="#contact">Book Now <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>DJ Sir Pee <span>Entertainment</span></h1>
+        <p class="hero-tagline">Your perfect DJ for every occasion!</p>
+        <p class="hero-description">We bring your celebrations to life with great music, professional sound and unforgettable entertainment. Let’s make your next event special.</p>
+        <a class="button" href="#contact">Book our service <span>→</span></a>
+      </div>
+      <div class="hero-photo-wrap"><img class="hero-photo" src="assets/dj-sir-pee.jpg" alt="DJ Sir Pee"></div>
+      <div class="hero-note">MUSIC<br><span>CONNECTS</span><br>PEOPLE!</div>
+    </section>
+
+    <section class="content-section services-section" id="services">
+      <div class="section-heading"><span></span><h2>Our DJ Services</h2><span></span></div>
+      <div class="service-grid">
+        <article class="service-card"><img src="assets/wedding.jpg" alt="Wedding celebration"><div><h3>Wedding DJ</h3><p>Great music for your special day.</p></div></article>
+        <article class="service-card"><img src="assets/burial.jpg" alt="Outdoor event and memorial gathering"><div><h3>Burial DJ</h3><p>Dignified and well-coordinated sound service.</p></div></article>
+        <article class="service-card"><img src="assets/birthday.jpg" alt="Birthday cake and celebration"><div><h3>Birthday DJ</h3><p>Fun, lively and memorable celebration.</p></div></article>
+        <article class="service-card"><img src="assets/events.jpg" alt="Concert crowd enjoying music"><div><h3>Other Events</h3><p>Concerts, parties, conferences and more.</p></div></article>
+      </div>
+    </section>
+
+    <section class="content-section prices-section" id="prices">
+      <div class="section-heading"><span></span><h2>Our Price List</h2><span></span></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>S/N</th><th>Serial Number</th><th>Product/Service Name</th><th>Description</th><th>Price (₦)</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>DJ-100234</td><td>DJ SIR PEE</td><td>DJ Service</td><td>250,000</td></tr>
+          <tr><td>2</td><td>DJ-100235</td><td>DJ SIR PEE</td><td>Wedding DJ</td><td>250,000</td></tr>
+          <tr><td>3</td><td>DJ-100236</td><td>DJ SIR PEE</td><td>Burial DJ</td><td>300,000</td></tr>
+          <tr><td>4</td><td>DJ-100237</td><td>DJ SIR PEE</td><td>Birthday DJ</td><td>150,000</td></tr>
+          <tr><td>5</td><td>DJ-100238</td><td>DJ SIR PEE</td><td>Other Events</td><td>100,000+</td></tr>
+        </tbody>
+      </table></div>
+      <p class="price-note">Prices may vary depending on event location, duration and service requirements.</p>
+    </section>
+
+    <section class="lower-grid">
+      <section class="panel" id="register">
+        <h2>Register for Promotional Offers</h2>
+        <form id="promo-form" class="stack-form">
+          <label>Full Name<input type="text" name="fullName" value="IPUOLE PETER ANTHONY" required></label>
+          <label>Email Address<input type="email" name="email" value="ipuolepeter2020@gmail.com" required></label>
+          <label>Phone Number<input type="tel" name="phone" value="07035531164,09043324541" required></label>
+          <fieldset><legend>Gender</legend><label class="inline"><input type="radio" name="gender" value="Male" checked required> Male</label><label class="inline"><input type="radio" name="gender" value="Female"> Female</label></fieldset>
+          <label>Preferred Product/Service<select name="service" required><option>Wedding DJ</option><option>Burial DJ</option><option>Birthday DJ</option><option>Other Events</option></select></label>
+          <button class="button form-button" type="submit">Submit Registration</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel" id="feedback">
+        <h2>Feedback and Suggestions</h2>
+        <form id="feedback-form" class="feedback-form">
+          <label class="visually-hidden" for="feedback-text">Your feedback or suggestion</label>
+          <textarea id="feedback-text" name="feedback" placeholder="Enter your feedback or suggestion here..." required></textarea>
+          <button class="button form-button" type="submit">Submit Feedback</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel contact-panel" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-details">
+          <p><span>📍</span><span>No 35 Agiga Community,<br>Igoli, Ogoja, Cross River State.</span></p>
+          <p><span>☎</span><a href="tel:07035531164">07035531164,09043324541</a></p>
+          <p><span>✉</span><a href="mailto:ipuolepeter2020@gmail.com">ipuolepeter2020@gmail.com</a></p>
+        </div>
+        <a class="button whatsapp-button" href="https://wa.me/2347035531164,09043324541" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </section>
+    </section>
+
+    <section class="newsletter">
+      <div><h2>Subscribe to Our Newsletter</h2><p>Get updates, special offers and celebration ideas.</p></div>
+      <form id="newsletter-form"><label class="visually-hidden" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Enter your email address" required><button class="button" type="submit">Subscribe</button></form>
+      <p class="newsletter-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> DJ Sir Pee Entertainment. All Rights Reserved.</p><p>Making every moment memorable!</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
